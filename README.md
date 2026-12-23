@@ -1,8 +1,8 @@
 # DimensionalPlotRecipes.jl
 
-[![Build Status](https://github.com/SciML/DimensionalPlotRecipes.jl/workflows/CI/badge.svg)](https://github.com/SciML/DimensionalPlotRecipes.jl/actions?query=workflow%3ACI)
-[![Coverage Status](https://coveralls.io/repos/JuliaDiffEq/DimensionalPlotRecipes.jl/badge.svg?branch=master&service=github)](https://coveralls.io/github/JuliaDiffEq/DimensionalPlotRecipes.jl?branch=master)
-[![codecov.io](http://codecov.io/github/JuliaDiffEq/DimensionalPlotRecipes.jl/coverage.svg?branch=master)](http://codecov.io/github/JuliaDiffEq/DimensionalPlotRecipes.jl?branch=master)
+[![Build Status](https://github.com/SciML/DimensionalPlotRecipes.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/DimensionalPlotRecipes.jl/actions/workflows/Tests.yml)
+[![Coverage Status](https://coveralls.io/repos/github/SciML/DimensionalPlotRecipes.jl/badge.svg?branch=master&service=github)](https://coveralls.io/github/SciML/DimensionalPlotRecipes.jl?branch=master)
+[![codecov.io](https://codecov.io/gh/SciML/DimensionalPlotRecipes.jl/coverage.svg?branch=master)](https://codecov.io/gh/SciML/DimensionalPlotRecipes.jl?branch=master)
 
 DimensionalPlotRecipes.jl is a recipe library for higher dimensional plotting
 with Plots.jl. Current recipes in the package include:
