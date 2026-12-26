@@ -1,7 +1,7 @@
 module DimensionalPlotRecipes
 
 using RecipesBase: RecipesBase, @recipe
-using LinearAlgebra: LinearAlgebra, norm
+using LinearAlgebra: norm
 import PrecompileTools: @compile_workload, @setup_workload
 
 # Splits a complex matrix to its real and complex parts
